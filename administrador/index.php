@@ -1,0 +1,16 @@
+<!-- aqui abra el login etc  -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador del sitio web</title>
+</head>
+
+<body>
+
+
+</body>
+
+</html>
